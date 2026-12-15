@@ -3,32 +3,35 @@
 Cross-platform school finance management application for Complexe Scolaire Saint Thomas (CSST), Buhimba–Nyabyunyu, Goma, DRC.
 
 ## Initial foundation
-- Flutter Android and Windows application
-- Local-first design; financial data stays on the device in this starter
-- USD and CDF currency support is planned at transaction level
-- Role model: Promoter (sole super administrator), Direction, Comptable, Caissier
-- Official CSST logo is intentionally a placeholder until the original image is supplied
+
+- Flutter Android and Windows application.
+- Local-first design with SQLite database.
+- USD and CDF currency support.
+- Roles: Promoter (sole super administrator), Direction, Accountant and Cashier.
+- Official CSST logo will be added later.
+
+## Official school logo
+
+The original CSST logo must be used as:
+- Android and Windows application icon.
+- Login and splash screen logo.
+- Dashboard logo.
+- Subtle background watermark.
+- Receipts and financial reports.
+
+Do not replace or redesign the official logo.
 
 ## Build
-Install Flutter and enable the Android or Windows desktop target, then run:
 
-```bash
+Install Flutter and enable the Android or Windows development platform.
+
+Run:
 flutter pub get
 flutter run
-```
 
 Android APK:
-```bash
 flutter build apk --release
-```
 
-Windows (run on Windows):
-```bash
-flutter config --enable-windows-desktop
-flutter build windows --release
-```
+## Security
 
-The GitHub Actions workflows build Android on GitHub-hosted Linux and Windows on GitHub-hosted Windows runners.
-
-## Important security note
-This is a starter foundation, not production-ready accounting software. Before real school use, implement authentication, encrypted backups, audit logs, tested permissions, data migration, and secure cloud synchronization. There is no universal password or developer backdoor.
+This is an initial foundation. Authentication, permissions, secure backups, audit logs and cloud synchronization must be completed and tested before using real financial data.
