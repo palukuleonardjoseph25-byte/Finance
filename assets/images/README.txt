@@ -1,0 +1,1 @@
+Official CSST logo placeholder. Replace only with the school's original logo file; preserve its appearance and proportions.
