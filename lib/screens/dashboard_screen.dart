@@ -18,6 +18,14 @@ class DashboardScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('SAINT THOMAS FINANCE'),
         centerTitle: false,
+        leadingWidth: 64,
+        leading: Padding(
+          padding: const EdgeInsets.all(8),
+          child: Image.asset(
+            'assets/images/csst-logo.jpg',
+            fit: BoxFit.contain,
+          ),
+        ),
       ),
       body: SafeArea(
         child: ListView(
@@ -27,16 +35,30 @@ class DashboardScreen extends StatelessWidget {
               child: Padding(
                 padding: const EdgeInsets.all(18),
                 child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
-                    Text('COMPLEXE SCOLAIRE SAINT THOMAS',
-                        style: TextStyle(fontWeight: FontWeight.bold)),
-                    SizedBox(height: 6),
-                    Text('Buhimba–Nyabyunyu • Goma, RDC'),
-                    SizedBox(height: 12),
-                    Text('AMOUR • BIEN ÊTRE • EXCELLENCE'),
-                    SizedBox(height: 12),
-                    Text('Welcome to the school finance workspace.'),
+                  children: [
+                    Image.asset(
+                      'assets/images/csst-logo.jpg',
+                      height: 110,
+                      fit: BoxFit.contain,
+                    ),
+                    const SizedBox(height: 14),
+                    const Text(
+                      'COMPLEXE SCOLAIRE SAINT THOMAS',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                    const SizedBox(height: 6),
+                    const Text('Buhimba–Nyabyunyu • Goma, RDC'),
+                    const SizedBox(height: 12),
+                    const Text(
+                      'AMOUR • BIEN ÊTRE • EXCELLENCE',
+                      textAlign: TextAlign.center,
+                    ),
+                    const SizedBox(height: 12),
+                    const Text(
+                      'Welcome to the school finance workspace.',
+                      textAlign: TextAlign.center,
+                    ),
                   ],
                 ),
               ),
@@ -58,7 +80,11 @@ class DashboardScreen extends StatelessWidget {
                   child: InkWell(
                     borderRadius: BorderRadius.circular(12),
                     onTap: () => ScaffoldMessenger.of(context).showSnackBar(
-                      SnackBar(content: Text('${item.title} module is planned for the next development step.')),
+                      SnackBar(
+                        content: Text(
+                          '${item.title} module is planned for the next development step.',
+                        ),
+                      ),
                     ),
                     child: Padding(
                       padding: const EdgeInsets.all(14),
@@ -68,9 +94,15 @@ class DashboardScreen extends StatelessWidget {
                         children: [
                           Icon(item.icon, size: 30),
                           const SizedBox(height: 10),
-                          Text(item.title, style: const TextStyle(fontWeight: FontWeight.bold)),
+                          Text(
+                            item.title,
+                            style: const TextStyle(fontWeight: FontWeight.bold),
+                          ),
                           const SizedBox(height: 4),
-                          Text(item.subtitle, style: Theme.of(context).textTheme.bodySmall),
+                          Text(
+                            item.subtitle,
+                            style: Theme.of(context).textTheme.bodySmall,
+                          ),
                         ],
                       ),
                     ),
